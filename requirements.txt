@@ -1,0 +1,10 @@
+python-dotenv
+click
+
+# dev
+pre-commit
+pytest
+black
+isort
+flake8
+mypy

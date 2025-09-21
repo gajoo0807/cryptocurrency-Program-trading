@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+
+[project]
+name = "mytrader"
+version = "0.1.0"
+description = "OKX Auto Trading Bot with LLM"
+authors = [{ name="Your Name", email="you@example.com" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "python-dotenv",
+  "click",
+]
+
+[project.optional-dependencies]
+dev = ["pre-commit", "pytest", "black", "isort", "flake8", "mypy"]
+
+[project.scripts]
+mytrader = "main:cli"
